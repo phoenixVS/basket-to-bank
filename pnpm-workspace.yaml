@@ -1,0 +1,9 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Supply-chain hardening: don't install versions published less than 24h ago,
+# and only allow install scripts for packages we explicitly trust.
+minimumReleaseAge: 1440
+onlyBuiltDependencies:
+  - esbuild

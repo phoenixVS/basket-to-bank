@@ -1,0 +1,30 @@
+{
+  "name": "@fena/core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/testing.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file-if-exists=../../.env src/db/migrate-cli.ts",
+    "db:seed": "node --env-file-if-exists=../../.env src/db/seed-cli.ts",
+    "db:reset": "node --env-file-if-exists=../../.env src/db/reset-cli.ts"
+  },
+  "dependencies": {
+    "@fena/contracts": "workspace:*",
+    "drizzle-orm": "^0.45.4",
+    "nodemailer": "^10.6.3",
+    "pg": "^8.23.1",
+    "pg-boss": "^12.41.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.31.11"
+  }
+}

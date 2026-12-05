@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prd_oak_desk",
+    "name": "Oak Writing Desk",
+    "shortDescription": "Solid oak desk with two drawers, 120 × 60 cm.",
+    "inStock": 12,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 34900, "eurMinor": 39900 }
+  },
+  {
+    "id": "prd_sofa",
+    "name": "Three-Seater Sofa",
+    "shortDescription": "Grey fabric sofa with removable covers.",
+    "inStock": 3,
+    "allowSellingWhenOutOfStock": true,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 79900, "eurMinor": 92900 }
+  },
+  {
+    "id": "prd_chair",
+    "name": "Ergonomic Office Chair",
+    "shortDescription": "Adjustable lumbar support and armrests.",
+    "inStock": 1,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 18999, "eurMinor": 21999 }
+  },
+  {
+    "id": "prd_headphones",
+    "name": "Noise-Cancelling Headphones",
+    "shortDescription": "Wireless over-ear headphones, 30h battery.",
+    "inStock": 25,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 19900, "eurMinor": 22900 }
+  },
+  {
+    "id": "prd_monitor",
+    "name": "27\" 4K Monitor",
+    "shortDescription": "IPS panel, USB-C with 90W charging.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 32900, "eurMinor": 37900 }
+  },
+  {
+    "id": "prd_keyboard",
+    "name": "Mechanical Keyboard",
+    "shortDescription": "Hot-swappable switches, UK ISO layout.",
+    "inStock": 40,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 8999 }
+  },
+  {
+    "id": "prd_lamp",
+    "name": "Desk Lamp",
+    "shortDescription": "Dimmable LED lamp with USB charging port.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": true,
+    "category": null,
+    "priceList": { "gbpMinor": 2999, "eurMinor": 3499 }
+  },
+  {
+    "id": "prd_plant",
+    "name": "Potted Monstera",
+    "shortDescription": "Easy-care indoor plant in a ceramic pot.",
+    "inStock": 8,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "eurMinor": 4500 }
+  }
+]

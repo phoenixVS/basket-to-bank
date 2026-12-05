@@ -1,0 +1,43 @@
+{
+  "name": "fena-orders",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.25.0",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @fena/api --filter @fena/worker --filter @fena/web dev",
+    "dev:api": "pnpm --filter @fena/api dev",
+    "dev:worker": "pnpm --filter @fena/worker dev",
+    "dev:web": "pnpm --filter @fena/web dev",
+    "db:generate": "pnpm --filter @fena/core db:generate",
+    "db:migrate": "pnpm --filter @fena/core db:migrate",
+    "db:seed": "pnpm --filter @fena/core db:seed",
+    "db:reset": "pnpm --filter @fena/core db:reset",
+    "build": "pnpm --filter @fena/web build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:e2e": "pnpm --filter @fena/web test:e2e",
+    "audit": "pnpm audit --prod"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@fena/api": "workspace:*",
+    "@fena/contracts": "workspace:*",
+    "@fena/core": "workspace:*",
+    "@fena/worker": "workspace:*",
+    "@testcontainers/postgresql": "^12.2.2",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "fast-check": "^4.11.0",
+    "globals": "^17.15.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
