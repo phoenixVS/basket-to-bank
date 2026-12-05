@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cus_alice",
+    "name": "Alice Walker",
+    "email": "alice@example.co.uk",
+    "deliveryCountry": "GB",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 3,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": [
+      { "code": "WELCOME10", "expired": false, "discountPercentage": 10, "category": null },
+      { "code": "SOFA20", "expired": false, "discountPercentage": 20, "category": "furniture" },
+      { "code": "OLD50", "expired": true, "discountPercentage": 50, "category": null }
+    ]
+  },
+  {
+    "id": "cus_bob",
+    "name": "Bob O'Brien",
+    "email": "bob@example.ie",
+    "deliveryCountry": "IE",
+    "orderCurrency": "EUR",
+    "completedOrdersCount": 1,
+    "abandonedOrdersCount": 2,
+    "discountCoupons": [
+      { "code": "TECH15", "expired": false, "discountPercentage": 15, "category": "electronics" },
+      { "code": "SAVE12", "expired": false, "discountPercentage": 12.5, "category": null }
+    ]
+  },
+  {
+    "id": "cus_carol",
+    "name": "Carol Murphy",
+    "email": "carol@example.ie",
+    "deliveryCountry": "IE",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 0,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": []
+  },
+  {
+    "id": "cus_dan",
+    "name": "Dan Smith",
+    "email": "dan@example.co.uk",
+    "deliveryCountry": "GB",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 12,
+    "abandonedOrdersCount": 1,
+    "discountCoupons": [
+      { "code": "VIP25", "expired": false, "discountPercentage": 25, "category": null }
+    ]
+  }
+]
