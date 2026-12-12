@@ -17,7 +17,7 @@
   "dependencies": {
     "@fena/contracts": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "nodemailer": "^10.6.3",
+    "nodemailer": "^10.6.5",
     "pg": "^8.23.1",
     "pg-boss": "^12.41.0",
     "zod": "^4.6.7"
